@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Xcode user state & caches (may contain local usernames and window paths)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.playground/timeline.xctimeline
+
+# Build & release artifacts (distribute via GitHub Releases, not git history)
+build/
+dist/
+*.dmg
+*.app
+*.pkg
+*.zip
+*.sha256
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# Signing credentials, certificates & secrets — NEVER commit these
+*.p12
+*.cer
+*.csr
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+!.env.example
+
+# Logs & temp files
+*.log
+tmp/
+*.tmp

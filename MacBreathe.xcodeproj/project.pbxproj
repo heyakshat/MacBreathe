@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA7E3D3372E2199DC4717A2F /* MacBreatheApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10D4C526045B395440356C0E /* MacBreatheApp.swift */; };
+		C23DE54969107EE14B94CF74 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F34F9ECF2D459EDA5928A4A /* AppController.swift */; };
+		4FDB65BE021C3A9399253B34 /* KeyboardBacklightControlling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 153106507C20212A41133014 /* KeyboardBacklightControlling.swift */; };
+		D1F6CFE5A7E572B3886C3DF3 /* CoreBrightnessController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E6F3FD1358A14171465BA88 /* CoreBrightnessController.swift */; };
+		5A093AD13CB47C04DE3131F7 /* SystemPowerMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6657FF1AE411BC64336DFF2 /* SystemPowerMonitor.swift */; };
+		098AE4C13B86092E2CFE484B /* BreathingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8DF2A5E61201E694DA30FBD /* BreathingEngine.swift */; };
+		473F9F7269A313540FF83669 /* BreathingEasing.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4569F866DE5EA5749AB26C /* BreathingEasing.swift */; };
+		56D0A87C8E2076B6145E9037 /* BreathingSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7310196F939966C044D60610 /* BreathingSettings.swift */; };
+		91D944FB83E1ADA000FF7861 /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DAF2013D1A8651A25B9F64A /* SettingsManager.swift */; };
+		D3F033024D1195E767A561E9 /* LaunchAtLoginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2E2C2BAB567AFE7A7A1B19 /* LaunchAtLoginManager.swift */; };
+		472F7366D6457C542A224E53 /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5825E9D8A802AE86DFEFA31 /* MenuBarContentView.swift */; };
+		94B28F1FD1F1BB9BD45DB983 /* BreathingPreviewBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4032314689FB5F64B3739F /* BreathingPreviewBar.swift */; };
+		A2C05BAE101DBBFD91707716 /* StatusBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E947351FFAF15BD7FC65415B /* StatusBadgeView.swift */; };
+		383CB65C6B130A7AD2FAB346 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 36E359169A38F15807306A45 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		10D4C526045B395440356C0E /* MacBreatheApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacBreatheApp.swift; sourceTree = "<group>"; };
+		9F34F9ECF2D459EDA5928A4A /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		9B2AB663ABB1C8236F66EA36 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F403EA57C0ED75E8DF931261 /* MacBreathe.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MacBreathe.entitlements; sourceTree = "<group>"; };
+		153106507C20212A41133014 /* KeyboardBacklightControlling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardBacklightControlling.swift; sourceTree = "<group>"; };
+		7E6F3FD1358A14171465BA88 /* CoreBrightnessController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreBrightnessController.swift; sourceTree = "<group>"; };
+		F6657FF1AE411BC64336DFF2 /* SystemPowerMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemPowerMonitor.swift; sourceTree = "<group>"; };
+		C8DF2A5E61201E694DA30FBD /* BreathingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingEngine.swift; sourceTree = "<group>"; };
+		BE4569F866DE5EA5749AB26C /* BreathingEasing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingEasing.swift; sourceTree = "<group>"; };
+		7310196F939966C044D60610 /* BreathingSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingSettings.swift; sourceTree = "<group>"; };
+		3DAF2013D1A8651A25B9F64A /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		CF2E2C2BAB567AFE7A7A1B19 /* LaunchAtLoginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginManager.swift; sourceTree = "<group>"; };
+		B5825E9D8A802AE86DFEFA31 /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContentView.swift; sourceTree = "<group>"; };
+		EE4032314689FB5F64B3739F /* BreathingPreviewBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingPreviewBar.swift; sourceTree = "<group>"; };
+		E947351FFAF15BD7FC65415B /* StatusBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadgeView.swift; sourceTree = "<group>"; };
+		36E359169A38F15807306A45 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		53E53CA961E38A93C6055A50 /* MacBreathe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacBreathe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6BB003CC19557B50E2307967 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D0A64AD997FEBCF7A4D14ED9 = {
+			isa = PBXGroup;
+			children = (
+				DF7443BE91FBA89BF4DB40D7 /* MacBreathe */,
+				7259C1C777B32D64B33F2AB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DF7443BE91FBA89BF4DB40D7 /* MacBreathe */ = {
+			isa = PBXGroup;
+			children = (
+				A69AA150FEE2F48B7643FBAD /* App */,
+				88DBFE4D45FA0D2952C84F4F /* Hardware */,
+				9CB62087B527C14FE02251FD /* Engine */,
+				3A8813B80D8FA11F2773F7AD /* Settings */,
+				764A6B3482954396F3A7C98C /* UI */,
+				36E359169A38F15807306A45 /* Assets.xcassets */,
+			);
+			path = MacBreathe;
+			sourceTree = "<group>";
+		};
+		7259C1C777B32D64B33F2AB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				53E53CA961E38A93C6055A50 /* MacBreathe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A69AA150FEE2F48B7643FBAD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				10D4C526045B395440356C0E /* MacBreatheApp.swift */,
+				9F34F9ECF2D459EDA5928A4A /* AppController.swift */,
+				9B2AB663ABB1C8236F66EA36 /* Info.plist */,
+				F403EA57C0ED75E8DF931261 /* MacBreathe.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		88DBFE4D45FA0D2952C84F4F /* Hardware */ = {
+			isa = PBXGroup;
+			children = (
+				153106507C20212A41133014 /* KeyboardBacklightControlling.swift */,
+				7E6F3FD1358A14171465BA88 /* CoreBrightnessController.swift */,
+				F6657FF1AE411BC64336DFF2 /* SystemPowerMonitor.swift */,
+			);
+			path = Hardware;
+			sourceTree = "<group>";
+		};
+		9CB62087B527C14FE02251FD /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				C8DF2A5E61201E694DA30FBD /* BreathingEngine.swift */,
+				BE4569F866DE5EA5749AB26C /* BreathingEasing.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		3A8813B80D8FA11F2773F7AD /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7310196F939966C044D60610 /* BreathingSettings.swift */,
+				3DAF2013D1A8651A25B9F64A /* SettingsManager.swift */,
+				CF2E2C2BAB567AFE7A7A1B19 /* LaunchAtLoginManager.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		764A6B3482954396F3A7C98C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B5825E9D8A802AE86DFEFA31 /* MenuBarContentView.swift */,
+				EE4032314689FB5F64B3739F /* BreathingPreviewBar.swift */,
+				E947351FFAF15BD7FC65415B /* StatusBadgeView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A13F9373A69CC2F88E5D6449 /* MacBreathe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C85CB47B014415311BC3AA01 /* Build configuration list for PBXNativeTarget "MacBreathe" */;
+			buildPhases = (
+				C14A07B64105506FA636038D /* Sources */,
+				6BB003CC19557B50E2307967 /* Frameworks */,
+				3788C02FB935138F74F2024F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacBreathe;
+			productName = MacBreathe;
+			productReference = 53E53CA961E38A93C6055A50 /* MacBreathe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0E0C04DD1A81868400F8B9AB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A13F9373A69CC2F88E5D6449 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = 9812E6ADFF14E0519987E460 /* Build configuration list for PBXProject "MacBreathe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0A64AD997FEBCF7A4D14ED9;
+			productRefGroup = 7259C1C777B32D64B33F2AB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A13F9373A69CC2F88E5D6449 /* MacBreathe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3788C02FB935138F74F2024F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				383CB65C6B130A7AD2FAB346 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C14A07B64105506FA636038D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA7E3D3372E2199DC4717A2F /* MacBreatheApp.swift in Sources */,
+				C23DE54969107EE14B94CF74 /* AppController.swift in Sources */,
+				4FDB65BE021C3A9399253B34 /* KeyboardBacklightControlling.swift in Sources */,
+				D1F6CFE5A7E572B3886C3DF3 /* CoreBrightnessController.swift in Sources */,
+				5A093AD13CB47C04DE3131F7 /* SystemPowerMonitor.swift in Sources */,
+				098AE4C13B86092E2CFE484B /* BreathingEngine.swift in Sources */,
+				473F9F7269A313540FF83669 /* BreathingEasing.swift in Sources */,
+				56D0A87C8E2076B6145E9037 /* BreathingSettings.swift in Sources */,
+				91D944FB83E1ADA000FF7861 /* SettingsManager.swift in Sources */,
+				D3F033024D1195E767A561E9 /* LaunchAtLoginManager.swift in Sources */,
+				472F7366D6457C542A224E53 /* MenuBarContentView.swift in Sources */,
+				94B28F1FD1F1BB9BD45DB983 /* BreathingPreviewBar.swift in Sources */,
+				A2C05BAE101DBBFD91707716 /* StatusBadgeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		85329DD01471E62FE1700766 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DAEF24814C8150BC7C151CCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B469157A303D6C5A139EA6F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MacBreathe/App/MacBreathe.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MacBreathe/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.MacBreathe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7B3DE108AC16D2985ACF0117 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MacBreathe/App/MacBreathe.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MacBreathe/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.MacBreathe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9812E6ADFF14E0519987E460 /* Build configuration list for PBXProject "MacBreathe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85329DD01471E62FE1700766 /* Debug */,
+				DAEF24814C8150BC7C151CCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C85CB47B014415311BC3AA01 /* Build configuration list for PBXNativeTarget "MacBreathe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B469157A303D6C5A139EA6F5 /* Debug */,
+				7B3DE108AC16D2985ACF0117 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0E0C04DD1A81868400F8B9AB /* Project object */;
+}
