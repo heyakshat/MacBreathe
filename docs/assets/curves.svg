@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Animated comparison of Natural LED, Smooth Sine, and Linear breathing curves">
+  <defs>
+    <filter id="curveGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style><![CDATA[
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      fill: #f1f5f9;
+    }
+    .label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #64748b;
+    }
+    .axis {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #64748b;
+    }
+  ]]></style>
+  <rect x="0.75" y="0.75" width="878.5" height="208.5" rx="16" fill="#0b0d10" stroke="#22262e" stroke-width="1.5" />
+  <g transform="translate(21, 22)">
+    <rect x="0" y="0" width="266" height="166" rx="12" fill="#12151a" stroke="#22262f" stroke-width="1" />
+    <text class="title" x="18" y="25" font-size="13">Natural (LED)</text>
+    <text class="label" x="248" y="25" font-size="10.5" text-anchor="end">sine ^ 1.8 · default</text>
+
+    <!-- Baseline guides -->
+    <line x1="22" y1="48" x2="244" y2="48" stroke="#20252e" stroke-dasharray="3 4" stroke-width="1" />
+    <line x1="22" y1="132" x2="244" y2="132" stroke="#282f3a" stroke-width="1" />
+
+    <!-- Shaded area under curve -->
+    <polygon points="22.0,132.0 22.0,132.0 27.6,132.0 33.1,131.9 38.6,131.6 44.2,130.8 49.8,129.4 55.3,127.1 60.8,123.9 66.4,119.6 72.0,114.2 77.5,107.9 83.1,100.7 88.6,92.8 94.2,84.7 99.7,76.6 105.2,68.8 110.8,61.9 116.3,56.1 121.9,51.7 127.4,48.9 133.0,48.0 138.6,48.9 144.1,51.7 149.6,56.1 155.2,61.9 160.8,68.8 166.3,76.6 171.9,84.7 177.4,92.8 182.9,100.7 188.5,107.9 194.1,114.2 199.6,119.6 205.1,123.9 210.7,127.1 216.2,129.4 221.8,130.8 227.4,131.6 232.9,131.9 238.4,132.0 244.0,132.0 244.0,132.0" fill="#e2e8f0" fill-opacity="0.09" />
+
+    <!-- Curve path -->
+    <polyline points="22.0,132.0 27.6,132.0 33.1,131.9 38.6,131.6 44.2,130.8 49.8,129.4 55.3,127.1 60.8,123.9 66.4,119.6 72.0,114.2 77.5,107.9 83.1,100.7 88.6,92.8 94.2,84.7 99.7,76.6 105.2,68.8 110.8,61.9 116.3,56.1 121.9,51.7 127.4,48.9 133.0,48.0 138.6,48.9 144.1,51.7 149.6,56.1 155.2,61.9 160.8,68.8 166.3,76.6 171.9,84.7 177.4,92.8 182.9,100.7 188.5,107.9 194.1,114.2 199.6,119.6 205.1,123.9 210.7,127.1 216.2,129.4 221.8,130.8 227.4,131.6 232.9,131.9 238.4,132.0 244.0,132.0" fill="none" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Animated dot tracing one full 4s breath cycle -->
+    <circle cx="22.0" cy="132.0" r="4.5" fill="#f8fafc" filter="url(#curveGlow)">
+      <animate attributeName="cx" values="22.0;27.6;33.1;38.6;44.2;49.8;55.3;60.8;66.4;72.0;77.5;83.1;88.6;94.2;99.7;105.2;110.8;116.3;121.9;127.4;133.0;138.6;144.1;149.6;155.2;160.8;166.3;171.9;177.4;182.9;188.5;194.1;199.6;205.1;210.7;216.2;221.8;227.4;232.9;238.4;244.0" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="132.0;132.0;131.9;131.6;130.8;129.4;127.1;123.9;119.6;114.2;107.9;100.7;92.8;84.7;76.6;68.8;61.9;56.1;51.7;48.9;48.0;48.9;51.7;56.1;61.9;68.8;76.6;84.7;92.8;100.7;107.9;114.2;119.6;123.9;127.1;129.4;130.8;131.6;131.9;132.0;132.0" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Axis captions -->
+    <text class="axis" x="22" y="150" font-size="9.5">0s</text>
+    <text class="axis" x="133.0" y="150" font-size="9.5" text-anchor="middle">peak (2s)</text>
+    <text class="axis" x="244" y="150" font-size="9.5" text-anchor="end">4s</text>
+  </g>
+  <g transform="translate(307, 22)">
+    <rect x="0" y="0" width="266" height="166" rx="12" fill="#12151a" stroke="#22262f" stroke-width="1" />
+    <text class="title" x="18" y="25" font-size="13">Smooth Sine</text>
+    <text class="label" x="248" y="25" font-size="10.5" text-anchor="end">0.5 - 0.5 cos(πt)</text>
+
+    <!-- Baseline guides -->
+    <line x1="22" y1="48" x2="244" y2="48" stroke="#20252e" stroke-dasharray="3 4" stroke-width="1" />
+    <line x1="22" y1="132" x2="244" y2="132" stroke="#282f3a" stroke-width="1" />
+
+    <!-- Shaded area under curve -->
+    <polygon points="22.0,132.0 22.0,132.0 27.6,131.5 33.1,129.9 38.6,127.4 44.2,124.0 49.8,119.7 55.3,114.7 60.8,109.1 66.4,103.0 72.0,96.6 77.5,90.0 83.1,83.4 88.6,77.0 94.2,70.9 99.7,65.3 105.2,60.3 110.8,56.0 116.3,52.6 121.9,50.1 127.4,48.5 133.0,48.0 138.6,48.5 144.1,50.1 149.6,52.6 155.2,56.0 160.8,60.3 166.3,65.3 171.9,70.9 177.4,77.0 182.9,83.4 188.5,90.0 194.1,96.6 199.6,103.0 205.1,109.1 210.7,114.7 216.2,119.7 221.8,124.0 227.4,127.4 232.9,129.9 238.4,131.5 244.0,132.0 244.0,132.0" fill="#60a5fa" fill-opacity="0.09" />
+
+    <!-- Curve path -->
+    <polyline points="22.0,132.0 27.6,131.5 33.1,129.9 38.6,127.4 44.2,124.0 49.8,119.7 55.3,114.7 60.8,109.1 66.4,103.0 72.0,96.6 77.5,90.0 83.1,83.4 88.6,77.0 94.2,70.9 99.7,65.3 105.2,60.3 110.8,56.0 116.3,52.6 121.9,50.1 127.4,48.5 133.0,48.0 138.6,48.5 144.1,50.1 149.6,52.6 155.2,56.0 160.8,60.3 166.3,65.3 171.9,70.9 177.4,77.0 182.9,83.4 188.5,90.0 194.1,96.6 199.6,103.0 205.1,109.1 210.7,114.7 216.2,119.7 221.8,124.0 227.4,127.4 232.9,129.9 238.4,131.5 244.0,132.0" fill="none" stroke="#93c5fd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Animated dot tracing one full 4s breath cycle -->
+    <circle cx="22.0" cy="132.0" r="4.5" fill="#93c5fd" filter="url(#curveGlow)">
+      <animate attributeName="cx" values="22.0;27.6;33.1;38.6;44.2;49.8;55.3;60.8;66.4;72.0;77.5;83.1;88.6;94.2;99.7;105.2;110.8;116.3;121.9;127.4;133.0;138.6;144.1;149.6;155.2;160.8;166.3;171.9;177.4;182.9;188.5;194.1;199.6;205.1;210.7;216.2;221.8;227.4;232.9;238.4;244.0" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="132.0;131.5;129.9;127.4;124.0;119.7;114.7;109.1;103.0;96.6;90.0;83.4;77.0;70.9;65.3;60.3;56.0;52.6;50.1;48.5;48.0;48.5;50.1;52.6;56.0;60.3;65.3;70.9;77.0;83.4;90.0;96.6;103.0;109.1;114.7;119.7;124.0;127.4;129.9;131.5;132.0" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Axis captions -->
+    <text class="axis" x="22" y="150" font-size="9.5">0s</text>
+    <text class="axis" x="133.0" y="150" font-size="9.5" text-anchor="middle">peak (2s)</text>
+    <text class="axis" x="244" y="150" font-size="9.5" text-anchor="end">4s</text>
+  </g>
+  <g transform="translate(593, 22)">
+    <rect x="0" y="0" width="266" height="166" rx="12" fill="#12151a" stroke="#22262f" stroke-width="1" />
+    <text class="title" x="18" y="25" font-size="13">Linear</text>
+    <text class="label" x="248" y="25" font-size="10.5" text-anchor="end">constant ramp</text>
+
+    <!-- Baseline guides -->
+    <line x1="22" y1="48" x2="244" y2="48" stroke="#20252e" stroke-dasharray="3 4" stroke-width="1" />
+    <line x1="22" y1="132" x2="244" y2="132" stroke="#282f3a" stroke-width="1" />
+
+    <!-- Shaded area under curve -->
+    <polygon points="22.0,132.0 22.0,132.0 27.6,127.8 33.1,123.6 38.6,119.4 44.2,115.2 49.8,111.0 55.3,106.8 60.8,102.6 66.4,98.4 72.0,94.2 77.5,90.0 83.1,85.8 88.6,81.6 94.2,77.4 99.7,73.2 105.2,69.0 110.8,64.8 116.3,60.6 121.9,56.4 127.4,52.2 133.0,48.0 138.6,52.2 144.1,56.4 149.6,60.6 155.2,64.8 160.8,69.0 166.3,73.2 171.9,77.4 177.4,81.6 182.9,85.8 188.5,90.0 194.1,94.2 199.6,98.4 205.1,102.6 210.7,106.8 216.2,111.0 221.8,115.2 227.4,119.4 232.9,123.6 238.4,127.8 244.0,132.0 244.0,132.0" fill="#64748b" fill-opacity="0.09" />
+
+    <!-- Curve path -->
+    <polyline points="22.0,132.0 27.6,127.8 33.1,123.6 38.6,119.4 44.2,115.2 49.8,111.0 55.3,106.8 60.8,102.6 66.4,98.4 72.0,94.2 77.5,90.0 83.1,85.8 88.6,81.6 94.2,77.4 99.7,73.2 105.2,69.0 110.8,64.8 116.3,60.6 121.9,56.4 127.4,52.2 133.0,48.0 138.6,52.2 144.1,56.4 149.6,60.6 155.2,64.8 160.8,69.0 166.3,73.2 171.9,77.4 177.4,81.6 182.9,85.8 188.5,90.0 194.1,94.2 199.6,98.4 205.1,102.6 210.7,106.8 216.2,111.0 221.8,115.2 227.4,119.4 232.9,123.6 238.4,127.8 244.0,132.0" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Animated dot tracing one full 4s breath cycle -->
+    <circle cx="22.0" cy="132.0" r="4.5" fill="#94a3b8" filter="url(#curveGlow)">
+      <animate attributeName="cx" values="22.0;27.6;33.1;38.6;44.2;49.8;55.3;60.8;66.4;72.0;77.5;83.1;88.6;94.2;99.7;105.2;110.8;116.3;121.9;127.4;133.0;138.6;144.1;149.6;155.2;160.8;166.3;171.9;177.4;182.9;188.5;194.1;199.6;205.1;210.7;216.2;221.8;227.4;232.9;238.4;244.0" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="132.0;127.8;123.6;119.4;115.2;111.0;106.8;102.6;98.4;94.2;90.0;85.8;81.6;77.4;73.2;69.0;64.8;60.6;56.4;52.2;48.0;52.2;56.4;60.6;64.8;69.0;73.2;77.4;81.6;85.8;90.0;94.2;98.4;102.6;106.8;111.0;115.2;119.4;123.6;127.8;132.0" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Axis captions -->
+    <text class="axis" x="22" y="150" font-size="9.5">0s</text>
+    <text class="axis" x="133.0" y="150" font-size="9.5" text-anchor="middle">peak (2s)</text>
+    <text class="axis" x="244" y="150" font-size="9.5" text-anchor="end">4s</text>
+  </g>
+</svg>
